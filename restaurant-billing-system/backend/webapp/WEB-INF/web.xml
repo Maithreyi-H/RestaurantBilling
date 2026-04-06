@@ -1,0 +1,50 @@
+<web-app xmlns="http://xmlns.jcp.org/xml/ns/javaee" 
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+         xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee 
+         http://xmlns.jcp.org/xml/ns/javaee/web-app_3_1.xsd" 
+         version="3.1">
+
+    <servlet>
+        <servlet-name>AddMenuServlet</servlet-name>
+        <servlet-class>backend.src.controller.AddMenuServlet</servlet-class>
+    </servlet>
+    
+    <servlet>
+        <servlet-name>GetMenuServlet</servlet-name>
+        <servlet-class>backend.src.controller.GetMenuServlet</servlet-class>
+    </servlet>
+    
+    <servlet>
+        <servlet-name>OrderServlet</servlet-name>
+        <servlet-class>backend.src.controller.OrderServlet</servlet-class>
+    </servlet>
+    
+    <servlet>
+        <servlet-name>BillServlet</servlet-name>
+        <servlet-class>backend.src.controller.BillServlet</servlet-class>
+    </servlet>
+    
+    <servlet-mapping>
+        <servlet-name>AddMenuServlet</servlet-name>
+        <url-pattern>/addMenu</url-pattern>
+    </servlet-mapping>
+    
+    <servlet-mapping>
+        <servlet-name>GetMenuServlet</servlet-name>
+        <url-pattern>/getMenu</url-pattern>
+    </servlet-mapping>
+    
+    <servlet-mapping>
+        <servlet-name>OrderServlet</servlet-name>
+        <url-pattern>/order</url-pattern>
+    </servlet-mapping>
+    
+    <servlet-mapping>
+        <servlet-name>BillServlet</servlet-name>
+        <url-pattern>/generateBill</url-pattern>
+    </servlet-mapping>
+
+    <welcome-file-list>
+        <welcome-file>index.jsp</welcome-file>
+    </welcome-file-list>
+</web-app>
